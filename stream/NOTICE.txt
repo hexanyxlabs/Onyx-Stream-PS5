@@ -1,0 +1,37 @@
+Onyx Stream 0.5.0. Copyright (C) 2026 Hexanyx.
+Free software under the GNU General Public License, version 3 or later,
+without any warranty. License text, complete source code and build scripts:
+https://github.com/hexanyxlabs/Onyx-Stream-PS5
+The names Onyx and Hexanyx, the logo and the interface artwork (ui2.bin and
+icon0.png) are not covered by the GPL. They may be passed on unchanged with
+Onyx Stream.
+Native tool and generated loader companion by BlackBearReloaded, GPL-3.0-or-later.
+Adaptations from ProsperoTV by ThatGuyKalvin and BlackBearReloaded (GPL-3.0-or-later).
+Public SDK v0.42 including resolver code by John Tornblom (GPL-3.0-or-later).
+SDL tile mapper by John Tornblom (zlib license).
+FFmpeg 8.0.4 (LGPL v3 or later). Modified TLS client and configuration.
+Mbed TLS 3.6.7 (Apache-2.0 option). Mozilla CA data from curl.se (MPL-2.0).
+Text is rendered from Inter by The Inter Project Authors (SIL Open Font License 1.1).
+https://mozilla.org/MPL/2.0/
+
+PL_MPEG - https://github.com/phoboslab/pl_mpeg
+Copyright (c) Dominic Szablewski
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.

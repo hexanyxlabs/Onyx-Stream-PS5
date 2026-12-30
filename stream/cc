@@ -1,0 +1,8 @@
+#!/bin/bash
+set -eu
+case " $* " in
+ *" -c "*|*" -E "*|*" -S "*) ;;
+ *) exec clang-19 -target x86_64-unknown-freebsd -fuse-ld="$(command -v ld.lld-19)" -nostdlib -Wl,--unresolved-symbols=ignore-all "$@" ;;
+esac
+# Keep the path of the build directory out of the title.
+exec clang-19 -target x86_64-sie-ps5 -ffile-prefix-map="${NET:-/none}"=. -fvisibility-nodllstorageclass=default -nostdinc -isystem "$(clang-19 -print-resource-dir)/include" -isystem "$SDK/include/freebsd" -fno-stack-protector -fno-plt -ffunction-sections -fdata-sections -fPIC "$@"
