@@ -1,0 +1,17 @@
+typedef struct {void *base; L reserved[3];} Buffer;
+typedef struct {U buttons; unsigned char lx,ly,rest[70], connected, spare[947];} Pad;
+extern int scePadInit(void),scePadOpen(int,int,int,void*),scePadReadState(int,Pad*),scePadClose(int);
+extern int sceUserServiceInitialize(void*),sceUserServiceGetInitialUser(int*);
+extern int sceAudioOutInit(void),sceAudioOutOpen(int,int,int,U,U,U),sceAudioOutOutput(int,const void*),sceAudioOutClose(int);
+extern int sceSystemServiceHideSplashScreen(void),sceVideoOutOpen(int,int,int,const void*);
+extern void sceVideoOutClose(int);
+extern int sceKernelAllocateMainDirectMemory(L,L,int,long*),sceKernelMapDirectMemory(void**,L,int,int,long,L);
+extern int sceKernelMunmap(void*,L),sceKernelReleaseDirectMemory(long,L),sceKernelUsleep(U);
+extern int sceKernelCreateEqueue(void**,const char*),sceKernelWaitEqueue(void*,void*,int,int*,U*),sceKernelDeleteEqueue(void*);
+extern int sceVideoOutAddFlipEvent(void*,int,void*),sceVideoOutDeleteFlipEvent(void*,int),sceVideoOutSetFlipRate(int,int);
+extern int sceVideoOutSubmitFlip(int,int,U,long);
+extern void sceVideoOutSetBufferAttribute2(void*,L,U,U,U,L,U,L);
+extern int sceVideoOutRegisterBuffers2(int,int,int,Buffer*,int,void*,int,void*);
+extern int sceKernelOpen(const char *,int,int),sceKernelClose(int);
+extern long sceKernelRead(int,void*,L),sceKernelLseek(int,long,int);
+extern L sceKernelGetProcessTime(void);
